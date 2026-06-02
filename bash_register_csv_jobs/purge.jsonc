@@ -1,0 +1,14 @@
+{
+  // purge_data_files / purge：递归删除 purge_root 下（含子目录）的 .csv / .tar
+  //
+  // 模式 A：按关键字（文件名须至少含一项，OR）
+  // 用法: bash_register_csv purge -j scripts/bash_register_csv_jobs/purge.jsonc --dry-run
+  "target": "purge_data_files",
+  "purge_root": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "file_name_keyword": ["jira3990", "jira3961"]
+
+  // 模式 B：删除 purge_root 下全部 .csv/.tar（无需 file_name_keyword）
+  // "target": "purge_data_files",
+  // "purge_root": "/path/to/folder",
+  // "all_csv_tar": true
+}

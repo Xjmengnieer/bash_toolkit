@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+_BIN_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+_PKG_ROOT="$(cd "${_BIN_DIR}/.." && pwd)"
+PY_SCRIPT="${_PKG_ROOT}/bash_toolkit/register_csvs.py"
+
+if [[ ! -f "${PY_SCRIPT}" ]]; then
+  echo "error: missing ${PY_SCRIPT}" >&2
+  exit 1
+fi
+
+export PYTHONPATH="${_PKG_ROOT}${PYTHONPATH:+:${PYTHONPATH}}"
+exec python3 "${PY_SCRIPT}" "$@"

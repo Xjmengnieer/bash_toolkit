@@ -1,0 +1,12 @@
+{
+  // apply_train_data_train_and_test → train_data.py
+  // 用法: bash_register_csv -j scripts/bash_register_csv_jobs/train_singlepinpad.jsonc --dry-run
+  "target": "train_data",
+  "part_name": "singlepad",
+  "csv_root": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "train_csvs": "clean_train",
+  "test_csvs": "clean_test",
+  "file_name_keyword": "jira_4098",
+  // "tar_folder": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "desp": "# jira_4098"
+}

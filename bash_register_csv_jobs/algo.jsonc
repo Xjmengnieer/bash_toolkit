@@ -1,0 +1,12 @@
+{
+  // apply_algo_test_utils → algo_test_utils.py
+  // 用法: bash_register_csv algo -j scripts/bash_register_csv_jobs/algo_singlepinpad.jsonc --dry-run
+  "target": "algo_test_utils",
+  "part_name": "singlepad",
+  "csv_root": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "data_folder": "tg_test",
+  "file_name_keyword": "jira_4098",
+  "desp": "# jira_4098 tg",
+  // "algo_valdataset": "jira4060_clean",
+  "algo_entry_keys": "jira_4098_tg"
+}

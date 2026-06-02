@@ -1,0 +1,12 @@
+{
+  // apply_special_supply → special_supply_data.py
+  // 用法: bash_register_csv supply -j scripts/bash_register_csv_jobs/supply_singlepad.jsonc --dry-run
+  "target": "special_supply_data",
+  "part_name": "singlepad",
+  "csv_root": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "supply_key": "jira_4098_tg",
+  "train_csvs": "tg_train",
+  "test_csvs": "tg_test",
+  "file_name_keyword": ["jira_4098"],
+  "desp": "# jira_4098"
+}

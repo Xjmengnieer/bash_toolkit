@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bash-toolkit"
+version = "0.1.0"
+description = "bash_utils & bash_register_csv: batch-edit training .sh and register CSV paths into project configs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Proprietary" }
+authors = [{ name = "Sailyond" }]
+
+[project.scripts]
+bash_utils = "bash_toolkit.bash_utils:main"
+bash_register_csv = "bash_toolkit.register_csvs:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bash_toolkit*"]

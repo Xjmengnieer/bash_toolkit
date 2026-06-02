@@ -1,0 +1,16 @@
+{
+  // apply_algo_test_utils → algo_test_utils.py
+  // 用法: bash_register_csv algo -j scripts/bash_register_csv_jobs/algo_singlepinpad.jsonc --dry-run
+  "--version_name=": {
+    "replace": [["v0.19.9", "v0.19.10"]],
+    "suffix": "tg"
+  },
+  "--ckp=": {
+    "replace": [["v0.19.9", "v0.19.10"]],
+    "suffix": "tg"
+  },
+  // // 不需要时整段用 // 注释掉即可（bash_utils 加载前会剥掉行注释）
+  "--specila_issue_list=": {
+    "suffix": ",jira_4098_tg"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  // apply_train_data_padgroup → train_data.py（padgroup 专用 rgb/white_mask 目录）
+  // 用法: bash_register_csv train -j scripts/bash_register_csv_jobs/train_padgroup.jsonc --dry-run
+  "target": "train_data",
+  "part_name": "padgroup",
+  "csv_root": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "rgb_train_csvs": "tg_train",
+  "rgb_test_csvs": "tg_test",
+  "file_name_keyword": "DA3821",
+  "tar_folder": "/home/sailyond/xianjianming/data/defect_processed_data",
+  "desp": "# padgroup 示例"
+}
